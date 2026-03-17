@@ -1,0 +1,17 @@
+Hello reviewer! Here are the credentials you need to test the API:
+
+1. Superuser (Admin):
+Username: admin
+Password: admin123
+
+2. Manager User (assigned to Manager group):
+Username: manager_user
+Password: Teste12345!
+
+3. Delivery Crew User (assigned to Delivery Crew group):
+Username: delivery_user
+Password: Teste12345!
+
+4. Customer User (no group assigned):
+Username: customer_user
+Password: Teste12345!
